@@ -1,6 +1,7 @@
 # Project 2: MapReduce
 
 **GOAL**: This project will provide you with experience building a system that involves multiple threads.
+**IMPORTANT**: Please read [SETUP](https://github.com/UCSC-CSE-130/project2-mapreduce/wiki/SETUP) on setting up the development environment.
 
 ## Introduction to MapReduce
 
