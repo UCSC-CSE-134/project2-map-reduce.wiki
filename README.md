@@ -282,4 +282,8 @@ hello,1
 world,1
 ```
 
-`word-count 1 1 hello.txt` would count the words in `hello.txt` using one mapper thread and one reducer thread and print the results to the standard output. 
+`word-count 1 1 hello.txt` would count the words in `hello.txt` using one mapper thread and one reducer thread and print the results to the standard output. `word-count 4 2 hello.txt` will do the same with four mapper threads and two reducer threads.
+
+It is possible that when you change the number of threads, you get the results in different orders. This is fine, and we will grade based on the correctness of the count.
+
+We will use this program and some other programs that include `mr.h` to test your `map_reduce` function.
