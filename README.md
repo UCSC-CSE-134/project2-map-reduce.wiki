@@ -81,7 +81,7 @@ Notice that calls to Map and Reduce are independent. For example, two threads ca
 
 ## Project Details
 
-In this project, you will implement a MapReduce-style multi-threaded data processing library. Your goal is to implement the `map_reduce` function in `mr.c` with the following signature:
+In this project, you will implement a MapReduce-style multi-threaded data processing library. Your goal is to complete the `map_reduce` function in `mr.c` with the following signature:
 
 ```c
 void map_reduce(mapper_t mapper, size_t num_mapper, reducer_t reducer,
