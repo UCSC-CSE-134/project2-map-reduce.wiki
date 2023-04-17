@@ -12,7 +12,7 @@ Modern computers are equipped with multiple cores, which allows multiple threads
 
 In the early 2000s, engineers at Google were facing a similar problem in a slightly different context. Large companies like Google needs to process large amounts of data, such as crawled documents, web request logs, etc., that is too large to be handled on one machine, and they use a cluster of hundreds or thousands of machines to complete them in a reasonable amount of time. Distributing work over computational entities make the program complex, even if the original, sequential program is simple.
 
-MapReduce is a programming model that makes it easy to think about such programs. It provides a powerful abstraction that allows developers to express simple computations but hides the complex details of distributing work.
+[MapReduce](https://research.google/pubs/pub62/) is a programming model that makes it easy to think about such programs. It provides a powerful abstraction that allows developers to express simple computations but hides the complex details of distributing work.
 
 ### Programming Model
 
