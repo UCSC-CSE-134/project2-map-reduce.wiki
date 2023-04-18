@@ -259,6 +259,7 @@ You need to store the results in the `output` list passed as an argument. Use `k
 In addition, your implementation must do the following:
 
 - You should not have a `main` function in `mr.c`.
+- `make` must create `mr.o`. We will use this object file to link your code with our test programs.
 - Your code must use POSIX threads (`pthread.h`).
 - Your code must not cause segfaults.
 - All source files must be formatted using clang-format. Run `make format` to format `.c` and `.h` files.
