@@ -288,3 +288,10 @@ world,1
 It is possible that when you change the number of threads, you get the results in different orders. This is fine, and we will grade based on the correctness of the count.
 
 We will use this program and some other programs that include `mr.h` to test your `map_reduce` function.
+
+## Grading and Testing Notes
+
+We will test your implementation with both visible and hidden test cases. 
+The visible tests only check basic correctness. 
+The hidden tests cover edge cases and more diverse inputs, and verify that your implementation correctly leverages parallelism. 
+If your code fails a hidden test, you are expected to debug and identify the issue on your own. Writing robust code that handles unexpected inputs is part of the assignment — in practice, you will never know all the ways your code will be tested. We strongly recommend writing your own test cases to thoroughly test your implementation.
