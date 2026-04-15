@@ -262,7 +262,7 @@ In addition, your implementation must do the following:
 - `make` must create `mr.o`. We will use this object file to link your code with our test programs.
 - Your code must use POSIX threads (`pthread.h`).
 - Your code must not cause segfaults.
-- All source files must be formatted using clang-format. Run `make format` to format `.c` and `.h` files.
+- All source files must be formatted using clang-format. Run `make format` to format `.c` and `.h` files. If you are failing `test_code_format` on Gradescope, **make sure you are using the DevContainer or have clang-format version 14** installed — different versions often produce different formatting results.
 - Your `map_reduce` must not leak memory. Use valgrind to check memory leaks.
 
 ## Testing with `word-count`
