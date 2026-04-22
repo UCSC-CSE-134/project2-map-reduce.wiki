@@ -294,5 +294,13 @@ We will use this program and some other programs that include `mr.h` to test you
 We will test your implementation with both visible and hidden test cases. 
 - The visible tests only check basic correctness. 
 - The hidden tests cover edge cases and more diverse inputs, and verify that your implementation correctly leverages parallelism. 
+- All points will come from the autograder.
 
 If your code fails a hidden test, you are expected to debug and identify the issue on your own. Writing robust code that handles unexpected inputs is part of the assignment — in practice, you will never know all the ways your code will be tested. We strongly recommend writing your own test cases to thoroughly test your implementation.
+
+## Submission
+
+Submit your code to Gradescope. You can either:
+
+- **Upload individual files** — your submission must include at least `mr.c`, `mr.h`, `kvlist.c`, `kvlist.h`, `hash.c`, `hash.h`, and `Makefile`. Missing any of these will cause the autograder to fail.
+- **Submit the entire repository via GitHub** — all files will be included automatically.
